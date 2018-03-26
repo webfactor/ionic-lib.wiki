@@ -4,5 +4,5 @@
 
 # Components
 
-[AppVersion]()
-[StatusMessage]()
+[AppVersion](AppVersion)  
+[StatusMessage](StatusMessage)
