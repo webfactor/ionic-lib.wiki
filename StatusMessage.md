@@ -1,0 +1,11 @@
+Shows a nice message with an icon to be used in an `<ion-list>`.
+
+## Example
+
+```
+<ion-list>
+    <wf-status-message icon?="pizza">
+        Content here. 👋
+    </wf-status-message>
+</ion-list>
+```
