@@ -1,6 +1,6 @@
 # Providers
 
-[Api]()
+[Api](Api)
 
 # Components
 
