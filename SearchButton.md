@@ -29,3 +29,5 @@ Emits when the user searches for a term. _$event_ holds the search term.
     Suchen nach...
 </button>
 ```
+
+![SearchButton](https://github.com/webfactor/ionic-lib/blob/master/screenshots/search-button.png)
