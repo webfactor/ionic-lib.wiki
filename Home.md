@@ -6,3 +6,4 @@
 
 [AppVersion](AppVersion)  
 [StatusMessage](StatusMessage)
+[ScrollableList](ScrollableList)
