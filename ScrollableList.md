@@ -5,8 +5,8 @@ Shows horizontal scrollable list items.
 `items: { title: string, imageUrl: string, icon: string}`  
 Items to display. Can contain title, imageUrl and icon name.
 
-`display: 'card' | 'chip'`  
-Show items as `ion-card` or `ion-chip`.  No icon is shown in Card Mode.
+`display?: 'card' | 'chip'`  
+Default 'card'. Show items as `ion-card` or `ion-chip`.  No icon is shown in Card Mode.
 
 `(itemClick)`  
 Event is thrown on clicking an item. Returns clicked item as `$event` param.
