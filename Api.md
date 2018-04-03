@@ -1,4 +1,6 @@
-Communicates with your api.
+Makes communication with your API a bliss. 😌
+
+## Methods
 
 ```
 setBaseUrl(baseUrl: string): void
