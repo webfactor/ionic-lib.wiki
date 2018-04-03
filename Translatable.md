@@ -7,7 +7,7 @@ getTranslations(keys: string | string[]): Promise<any>
 Gets the requested translations and stores them in the _translations_ property.
 
 ## Example
-
+```
 export class HomePageComponent {
     constructor(protected translate: TranslateService) {
        super(translate);
@@ -20,3 +20,4 @@ export class HomePageComponent {
         console.log(this.translations.someTranslation);
     }
 }
+```
