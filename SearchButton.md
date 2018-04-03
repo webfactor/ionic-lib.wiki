@@ -1,4 +1,5 @@
-Adds search functionality w/ history to any button. 🔍 
+Adds search functionality w/ history to any button. 🔍   
+Use `wf-search' on any `<button>` element.
 
 ## I/O
 `searchLabel?: string`  
