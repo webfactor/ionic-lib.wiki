@@ -8,13 +8,19 @@ items: { title: string, imageUrl: string, icon: string}
 ```
 Items to display. Can contain title, imageUrl and icon name.
 
-`display?: 'card' | 'chip'`  
+```typescript
+display?: 'card' | 'chip'
+```  
 Default: 'card'. Show items as _ion-card_ or _ion-chip_.  No icon is shown in Card Mode.
 
-`color?: string`  
+```typescript
+color?: string
+```
 Default: 'light'. Shows chips in the corresponding color. Use colors defined in _variables.scss_ file.
 
-`(itemClick)`  
+```typescript
+(itemClick)
+```
 Event is thrown on clicking an item. Returns clicked item as _$event_ param.
 
 ## Example
