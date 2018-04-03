@@ -9,7 +9,7 @@ Gets the requested translations and stores them in the _translations_ property.
 
 ## Example
 ```typescript
-export class HomePageComponent {
+export class HomePageComponent extends Translatable {
     constructor(protected translate: TranslateService) {
        super(translate);
        this.getTranslations('home').then(translations => {
