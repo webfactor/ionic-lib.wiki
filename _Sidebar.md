@@ -6,5 +6,8 @@ Components
 * [StatusMessage](StatusMessage)  
 * [ScrollableList](ScrollableList)
 
+Directives
+* [SearchButton](SearchButton)
+
 Other
 * [Translatable](Translatable)
