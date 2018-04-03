@@ -1,4 +1,5 @@
 Shows horizontal scrollable list items.
+Quite neat for toolbars. 👌
 
 ## I/O
 
@@ -6,7 +7,10 @@ Shows horizontal scrollable list items.
 Items to display. Can contain title, imageUrl and icon name.
 
 `display?: 'card' | 'chip'`  
-Default 'card'. Show items as `ion-card` or `ion-chip`.  No icon is shown in Card Mode.
+Default: 'card'. Show items as `ion-card` or `ion-chip`.  No icon is shown in Card Mode.
+
+`color?: 'default' | 'primary' | 'secondary' | 'danger' | 'light' | 'dark'`
+Default: 'light'. Shows chips in the corresponding color.
 
 `(itemClick)`  
 Event is thrown on clicking an item. Returns clicked item as `$event` param.
