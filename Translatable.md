@@ -1,5 +1,5 @@
 Abstract class that makes retrieving translations in your controllers easier.
-Extend pages / components with this one.
+Extend pages / components with this one. Adds a _translations_ property, where all the requested translations are stored.
 
 ```
 getTranslations(keys: string | string[]): Promise<any>
