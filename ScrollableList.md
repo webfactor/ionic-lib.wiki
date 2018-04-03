@@ -3,7 +3,7 @@ Looks quite neat in toolbars. 👌
 
 ## I/O
 
-`items: { title: string, imageUrl: string, icon: string}`  
+```items: { title: string, imageUrl: string, icon: string}```typescript
 Items to display. Can contain title, imageUrl and icon name.
 
 `display?: 'card' | 'chip'`  
