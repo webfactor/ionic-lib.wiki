@@ -1,5 +1,5 @@
 Shows horizontal scrollable list items.
-Quite neat for toolbars. 👌
+Looks quite neat in toolbars. 👌
 
 ## I/O
 
