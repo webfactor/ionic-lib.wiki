@@ -6,7 +6,7 @@ Icon to show. Use ionicon names.
 
 ## Example
 
-```
+```html
 <ion-list>
     <wf-status-message icon="pizza">
         Content here. 👋
