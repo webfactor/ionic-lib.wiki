@@ -1,8 +1,10 @@
 Shows a nice message with an icon to be used in an `<ion-list>`.
 
 ## I/O
-`icon?: string`
-Icon to show. Use ionicon names.
+```typescript
+icon?: string
+```
+Icon to show. Use ionicons.
 
 ## Example
 
