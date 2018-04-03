@@ -9,3 +9,5 @@ Shows a nice message with an icon to be used in an `<ion-list>`.
     </wf-status-message>
 </ion-list>
 ```
+
+![StatusMessage](https://github.com/webfactor/ionic-lib/blob/master/screenshots/status-message.png)
