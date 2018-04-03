@@ -2,13 +2,13 @@ Abstract class that makes retrieving translations in your controllers easier.
 Extend pages / components with this one. Adds a _translations_ property, where all the requested translations are stored.
 
 ## Methods
-```
+```typescript
 getTranslations(keys: string | string[]): Promise<any>
 ```
 Gets the requested translations and stores them in the _translations_ property.
 
 ## Example
-```
+```typescript
 export class HomePageComponent {
     constructor(protected translate: TranslateService) {
        super(translate);
