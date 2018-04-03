@@ -2,19 +2,29 @@ Adds search functionality w/ history to any button. 🔍
 Use `[wf-search]` attribute on any `<button>` element.
 
 ## I/O
-`searchLabel?: string`  
+```typescript
+searchLabel?: string
+```
 Default: 'Suche nach'. String for display in the title and the searchbar placeholder.
 
-`searchHistoryLabel?: string`  
+```typescript
+searchHistoryLabel?: string
+```  
 Default: 'Suchverlauf'. Title for the search history.
 
-`searchPlaceholder?: string`  
+```typescript
+searchPlaceholder?: string
+``` 
 Default: 'Bitte gib einen Suchbegriff ein und tippe auf die Lupe.'. Get displayed when history items are present.
 
-`searchPlaceholderIcon?: string`  
+```typescript
+searchPlaceholderIcon?: string
+```
 Default: 'search'. Icon that gets displayed in the history placeholder. Use ionicons.
 
-`(search)`  
+```typescript
+(search)
+```
 Emits when the user searches for a term. _$event_ holds the search term.
 
 ## Example
