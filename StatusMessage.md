@@ -1,10 +1,14 @@
 Shows a nice message with an icon to be used in an `<ion-list>`.
 
+## I/O
+`icon?: string`
+Icon to show. Use ionicon names.
+
 ## Example
 
 ```
 <ion-list>
-    <wf-status-message icon?="pizza">
+    <wf-status-message icon="pizza">
         Content here. 👋
     </wf-status-message>
 </ion-list>
