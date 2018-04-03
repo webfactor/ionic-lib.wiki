@@ -1,7 +1,7 @@
-* Providers
-  * [Api](Api)
+Providers
+* [Api](Api)
 
-* Components
-  * [AppVersion](AppVersion)  
-  * [StatusMessage](StatusMessage)  
-  * [ScrollableList](ScrollableList)
+Components
+* [AppVersion](AppVersion)  
+* [StatusMessage](StatusMessage)  
+* [ScrollableList](ScrollableList)
