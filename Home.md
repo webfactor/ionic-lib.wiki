@@ -5,5 +5,5 @@
 # Components
 
 [AppVersion](AppVersion)  
-[StatusMessage](StatusMessage)
+[StatusMessage](StatusMessage)  
 [ScrollableList](ScrollableList)
