@@ -18,7 +18,7 @@ Default: 'search'. Icon that gets displayed in the history placeholder. Use ioni
 Emits when the user searches for a term. _$event_ holds the search term.
 
 ## Example
-```
+```html
 <button ion-button icon-left color="primary" 
     wf-search 
     (search)="onSearch($event)" 
