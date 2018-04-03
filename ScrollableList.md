@@ -14,7 +14,7 @@ Event is thrown on clicking an item. Returns clicked item as `$event` param.
 ## Example
 ```
 <wf-scrollable-list [items]="items" (itemClick)="onItemClick($event)" display="chip">
-    <!-- Place content here at the beginning of the list. Don't use <ion-label> in here. -->
+    <!-- Additional content is placed at the beginning of the list. Don't use <ion-label> in here. -->
     <ion-chip>
         <ion-icon name="close"></ion-icon>
         Remove Filter
