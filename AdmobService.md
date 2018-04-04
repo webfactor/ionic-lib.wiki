@@ -11,7 +11,7 @@ Based on [AdmobFree](https://ionicframework.com/docs/native/admob-free/). Cordov
 }
 ```
 
-## I/O
+## Methods
 
 ```typescript
 setBannerIds(ids: { android: string; ios: string }): void
