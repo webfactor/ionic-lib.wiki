@@ -21,3 +21,17 @@ Presents an alert. The Promise is fulfilled when closing the dialog.
 confirm(message: string, title: string = null, subTitle: string = null): Promise<any>
 ```
 Presents an confirmation dialog. The Promise is fulfilled on accept, rejected on decline.
+
+## Example
+```typescript
+constructor(private alertService: AlertService) {}
+
+confirmPizzaOrder(): void {
+    this.alertService.confirm('Do you really want to order a triple cheese pizza?')
+        .then(() => {
+            // Pizza order confirmed.
+        }, err => {
+            // Pizza order cancelled.
+        });
+}
+```
