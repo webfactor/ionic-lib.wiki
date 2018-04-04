@@ -1,6 +1,11 @@
 Simplifies the display of Admob banner & interstitial. 💰  
 Based on [AdmobFree](https://ionicframework.com/docs/native/admob-free/). Cordova and Ionic Native plugins must be installed.
 
+❗️ For the time being use our own [webfactor fork](https://github.com/webfactor/lycwed-cordova-plugin-admob-free.git) of admob-free plugin:
+```json
+"lycwed-cordova-plugin-admob-free": "https://github.com/webfactor/lycwed-cordova-plugin-admob-free.git"
+```
+
 ## I/O
 
 ```typescript
