@@ -1,4 +1,4 @@
-Displays alerts / confirmation dialogs the easy way! 🚨 
+Displays alerts and confirmation dialogs the easy way! 🚨 
 
 Depends on `@ngx-translate/core', which should be installed and implemented.  
 The dialogs expect the following translations. If not present, "Ok" and "Abbrechen" are used.
