@@ -5,7 +5,7 @@ Based on [AdmobFree](https://ionicframework.com/docs/native/admob-free/). Cordov
 ```json
 // package.json
 "lycwed-cordova-plugin-admob-free": "https://github.com/webfactor/lycwed-cordova-plugin-admob-free.git"
-(...)
+
 "lycwed-cordova-plugin-admob-free": {
     "GOOGLE_API_VERSION": "11.2.0"
 }
