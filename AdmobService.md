@@ -3,6 +3,7 @@ Based on [AdmobFree](https://ionicframework.com/docs/native/admob-free/). Cordov
 
 ❗️ For the time being use our own [webfactor fork](https://github.com/webfactor/lycwed-cordova-plugin-admob-free.git) of admob-free plugin:
 ```json
+// package.json
 "lycwed-cordova-plugin-admob-free": "https://github.com/webfactor/lycwed-cordova-plugin-admob-free.git"
 ```
 
