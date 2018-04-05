@@ -1,7 +1,22 @@
-Checks for updated privacy contents and shows a privacy confirmation dialog. ✅
+Checks for updated privacy contents and shows a privacy confirmation dialog, if one is found. ✅
+The dialog can not be dismissed without confirmation.
 
 ## Methods:
 ```typescript
 setUrl(url: string): void
 ```
-Sets the url to the api. The privacy document should sit in _documents_ or _data.documents_ and at least contain a _title_, _body_ and _updatedAt_ property.
+Sets the url to the api. The privacy document should sit in _documents_ or _data.documents_ property of the resposne object. It should at least contain a _title_, _body_ and _updatedAt_ property.
+
+```typescript
+checkForPrivacyUpdates(autoConfirm: boolean = true): Promise<any> 
+```
+Checks for an updated privacy document since the last confirmation. 
+* Resolves if an updated document is present.
+* Rejects if there are no updates.
+* When using the _ autoConfirm_ flag, the promise resolves on confirmation.
+
+```typescript
+presentConfirmationModal(): Promise<any>
+```
+Unconditionally presents the confirmation dialog, not taking the last confirmation date in concern.
+Resolves on confirmation.
