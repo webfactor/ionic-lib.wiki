@@ -3,6 +3,7 @@ Services / Providers
 * [AdmobService](AdmobService)
 * [AlertService](AlertService)
 * [ToastService](ToastService)
+* [PrivacyService](PrivacyService)
 
 
 Components
