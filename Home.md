@@ -2,7 +2,8 @@
 [Api](Api)  
 [AdmobService](AdmobService)  
 [AlertService](AlertService)  
-[ToastService](ToastService)
+[ToastService](ToastService)  
+[PrivacyService](PrivacyService)
 
 # Components
 [AppVersion](AppVersion)  
