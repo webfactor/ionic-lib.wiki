@@ -5,7 +5,7 @@ The dialog can not be dismissed without confirmation.
 ```typescript
 setUrl(url: string): void
 ```
-Sets the url to the api. The privacy document should sit in _documents_ or _data.documents_ property of the resposne object. It should at least contain a _title_, _body_ and _updatedAt_ property.
+Sets the url to the api. The privacy document should sit in _documents_ or _data.documents_ property of the response object. It should at least contain a _title_, _body_ and _updatedAt_ property.
 
 ```typescript
 checkForPrivacyUpdates(autoConfirm: boolean = true): Promise<any> 
