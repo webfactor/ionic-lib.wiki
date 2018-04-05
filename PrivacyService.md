@@ -1,4 +1,4 @@
-Checks for updated privacy contents and shows a privacy confirmation dialog. ✅
+Checks for updated privacy contents and shows a privacy confirmation dialog. ✅  
 The dialog can not be dismissed without confirmation.
 
 ## Methods:
