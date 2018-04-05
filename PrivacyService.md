@@ -20,3 +20,22 @@ presentConfirmationModal(): Promise<any>
 ```
 Unconditionally presents the confirmation dialog, not taking the last confirmation date in concern.
 Resolves on confirmation.
+
+## Example
+```typescript
+export class AppComponent implements OnInit {
+    constructor(private privacyService: PrivacyService) {}
+
+    ngOnInit(): void {
+        this.privacyService.setUrl('http://webfactormedia.de/api/v1/documents');
+        this.privacyService.checkForPrivacyUpdates(true).then(
+            () => {
+                console.log('confirmed');
+            },
+            err => {
+                console.log('no updates');
+            }
+        );
+    }
+}
+```
