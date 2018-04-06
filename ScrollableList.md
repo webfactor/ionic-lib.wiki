@@ -4,7 +4,7 @@ Looks quite neat in toolbars. 👌
 ## I/O
 
 ```typescript
-items: { title: string, imageUrl: string, icon: string}
+items: { title: string, imageUrl: string, icon: string }[]
 ```
 Items to display. Can contain title, imageUrl and icon name.
 
